@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EXP4</string>
+    <string name="main_activity_text">This is the Main Activity</string>
+    <string name="second_activity_text">This is the Second Activity</string>
+    <string name="btn_go_to_second">Go to Second Activity</string>
+    <string name="btn_back">Back to Main Activity</string>
+</resources>
